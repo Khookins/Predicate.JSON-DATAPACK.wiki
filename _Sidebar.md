@@ -1,4 +1,4 @@
-# Hey! Here Is A Better Sidebar, Which Contains All The Predicates You Need!
+# Hey! Here Is A Better Sidebar!
 
 ## General:
 ### [Homepage](https://github.com/Khookins/Predicate.JSON-DATAPACK/wiki)
